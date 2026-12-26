@@ -1,15 +1,15 @@
 {
-  "version": "0.66.25",
+  "version": "0.66.26",
   "engine": "4.6.3",
   "shell": 1,
   "android": {
-    "file": "frontier-0.66.25-android.pck",
-    "size": 4050596,
-    "sha256": "baa868c9ae0e82eadbf811eaf1dd120fd02e9c51faf1b7744a9fe87b690583c7"
+    "file": "frontier-0.66.26-android.pck",
+    "size": 4050580,
+    "sha256": "fc69fe25105f604b9472278008bf29a8c4d051e92b497ab4e5ef02ac1d077030"
   },
   "windows": {
-    "file": "frontier-0.66.25-windows.pck",
-    "size": 4019972,
-    "sha256": "96659c302fe7ee7f69a659fea7e302fb6fbe84807d85300cbdac8f3e07024bbf"
+    "file": "frontier-0.66.26-windows.pck",
+    "size": 4019956,
+    "sha256": "ab396e3944d4fc947c1a254386b7e57087bf6940f791f0a2f4881e99ba78135d"
   }
 }
