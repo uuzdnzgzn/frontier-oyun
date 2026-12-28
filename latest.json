@@ -1,27 +1,23 @@
 {
-  "version": "0.66.82",
+  "version": "0.66.84",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Eğitim kısaldı: 20 adım yerine 13",
-      "Kart şansı ve asker sınırı artık açıklanıyor",
-      "Koyduğun hex sayısı ekranda"
+      "Tepeler yenilendi: otlu sırtlar, büyük gri kayalar"
     ],
     "en": [
-      "A shorter lesson: 13 steps instead of 20",
-      "Card chance and the soldier limit are explained",
-      "The number of hexes you laid is on screen"
+      "New hills: grass ridges and big grey rocks"
     ]
   },
   "android": {
-    "file": "frontier-0.66.82-android.pck",
-    "size": 4371220,
-    "sha256": "586b1e853d317573fb258e2310300bfb669c2cabf170904772dd449ad4a9f682"
+    "file": "frontier-0.66.84-android.pck",
+    "size": 4373556,
+    "sha256": "95fce5249845e3fbdccaea93d7e30f1641c9183de13033b875f304446ff77573"
   },
   "windows": {
-    "file": "frontier-0.66.82-windows.pck",
-    "size": 4340612,
-    "sha256": "9344f35b3597a083048b90ac7d4927536febbd9b24c6df4c4b09f6ed55cc0087"
+    "file": "frontier-0.66.84-windows.pck",
+    "size": 4342948,
+    "sha256": "98d0e7fc70da486992e742790fd1f1781bfb60a2e54a1ee27e268c9473d28f05"
   }
 }
