@@ -1,23 +1,23 @@
 {
-  "version": "0.66.84",
+  "version": "0.66.86",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Tepeler yenilendi: otlu sırtlar, büyük gri kayalar"
+      "Tepe, maden ve açık ocak baştan çizildi"
     ],
     "en": [
-      "New hills: grass ridges and big grey rocks"
+      "Hills, mines and open pits redrawn"
     ]
   },
   "android": {
-    "file": "frontier-0.66.84-android.pck",
-    "size": 4373556,
-    "sha256": "95fce5249845e3fbdccaea93d7e30f1641c9183de13033b875f304446ff77573"
+    "file": "frontier-0.66.86-android.pck",
+    "size": 4373620,
+    "sha256": "7d39b4f67fa82431f05fe7ad7716c7c80306259f66b682e381c788027f880895"
   },
   "windows": {
-    "file": "frontier-0.66.84-windows.pck",
-    "size": 4342948,
-    "sha256": "98d0e7fc70da486992e742790fd1f1781bfb60a2e54a1ee27e268c9473d28f05"
+    "file": "frontier-0.66.86-windows.pck",
+    "size": 4343012,
+    "sha256": "4f82e7afa6ad50ffd5feb476d56e58e389d9e52d7f2ccd1be70528f2661735de"
   }
 }
