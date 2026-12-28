@@ -1,27 +1,27 @@
 {
-  "version": "0.66.76",
+  "version": "0.66.78",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Yan yana madenler tek büyük maden olur",
-      "Tarlalar, toprak yollar ve bataklık yenilendi",
-      "Çevrim içi oda kodu daha çabuk gelir"
+      "Uzak hexin yanını doldurunca \"sorun yok\" yazar",
+      "El dolu kalınca kart koy ya da sat uyarısı",
+      "Müzik cızırtısı için ses ayarı"
     ],
     "en": [
-      "Mines side by side become one big mine",
-      "New fields, dirt roads and swamp",
-      "Online room codes come sooner"
+      "Filling in around a far hex says all is good",
+      "A full hand reminds you to place or sell",
+      "A sound setting against crackling music"
     ]
   },
   "android": {
-    "file": "frontier-0.66.76-android.pck",
-    "size": 4358280,
-    "sha256": "ffe05785d721929493fd8d7649fcbae0e5b854c60a16e9060b5f597e70507fc3"
+    "file": "frontier-0.66.78-android.pck",
+    "size": 4361928,
+    "sha256": "69fe9b7d87876036e5a769c4760745a535c94706bbc432d854d843968b572716"
   },
   "windows": {
-    "file": "frontier-0.66.76-windows.pck",
-    "size": 4327656,
-    "sha256": "d545fe5d5c357f8548d9b75da6ca49a696b198695af06a41191a95289e639dc3"
+    "file": "frontier-0.66.78-windows.pck",
+    "size": 4331320,
+    "sha256": "481fe00dd5f095b2b06aabf71505778224e3649b973d44f1cb9a48c9294108e9"
   }
 }
