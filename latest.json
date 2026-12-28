@@ -1,23 +1,27 @@
 {
-  "version": "0.66.72",
+  "version": "0.66.74",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Kışlalar küçüldü, kaleyle orantılı"
+      "Köprüler artık her açıda, ahşap ve kemerli",
+      "Kesişen yollar sırayla geçer, köprü açar",
+      "Ova üstüne Ova: Yüksek Ova"
     ],
     "en": [
-      "Smaller barracks, in proportion to the keep"
+      "Bridges at any angle, in arched timber",
+      "Crossing roads take turns; a bridge frees them",
+      "Ova on Ova: a high Ova"
     ]
   },
   "android": {
-    "file": "frontier-0.66.72-android.pck",
-    "size": 4259020,
-    "sha256": "59e5239c1a06076e326eb5b3dd606621fce8a6fdf054e289be4899fb0b67140f"
+    "file": "frontier-0.66.74-android.pck",
+    "size": 4277388,
+    "sha256": "5a5cf93ab644a8f67e075caa624d82dcf43c02f10d06168d92a64f254fa07ba5"
   },
   "windows": {
-    "file": "frontier-0.66.72-windows.pck",
-    "size": 4228396,
-    "sha256": "021a760619ee830410441c52030117f7355d799e06cb03c2447bdbb187606b00"
+    "file": "frontier-0.66.74-windows.pck",
+    "size": 4246764,
+    "sha256": "c0f10ac4cd13770d522e7b97987332cf4f58dd00d9e8eaed707693db07e4af91"
   }
 }
