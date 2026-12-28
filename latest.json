@@ -1,27 +1,27 @@
 {
-  "version": "0.66.74",
+  "version": "0.66.76",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Köprüler artık her açıda, ahşap ve kemerli",
-      "Kesişen yollar sırayla geçer, köprü açar",
-      "Ova üstüne Ova: Yüksek Ova"
+      "Yan yana madenler tek büyük maden olur",
+      "Tarlalar, toprak yollar ve bataklık yenilendi",
+      "Çevrim içi oda kodu daha çabuk gelir"
     ],
     "en": [
-      "Bridges at any angle, in arched timber",
-      "Crossing roads take turns; a bridge frees them",
-      "Ova on Ova: a high Ova"
+      "Mines side by side become one big mine",
+      "New fields, dirt roads and swamp",
+      "Online room codes come sooner"
     ]
   },
   "android": {
-    "file": "frontier-0.66.74-android.pck",
-    "size": 4277388,
-    "sha256": "5a5cf93ab644a8f67e075caa624d82dcf43c02f10d06168d92a64f254fa07ba5"
+    "file": "frontier-0.66.76-android.pck",
+    "size": 4358280,
+    "sha256": "ffe05785d721929493fd8d7649fcbae0e5b854c60a16e9060b5f597e70507fc3"
   },
   "windows": {
-    "file": "frontier-0.66.74-windows.pck",
-    "size": 4246764,
-    "sha256": "c0f10ac4cd13770d522e7b97987332cf4f58dd00d9e8eaed707693db07e4af91"
+    "file": "frontier-0.66.76-windows.pck",
+    "size": 4327656,
+    "sha256": "d545fe5d5c357f8548d9b75da6ca49a696b198695af06a41191a95289e639dc3"
   }
 }
