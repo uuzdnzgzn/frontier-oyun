@@ -1,27 +1,23 @@
 {
-  "version": "0.66.78",
+  "version": "0.66.80",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Uzak hexin yanını doldurunca \"sorun yok\" yazar",
-      "El dolu kalınca kart koy ya da sat uyarısı",
-      "Müzik cızırtısı için ses ayarı"
+      "Yemek simgesi artık buğday"
     ],
     "en": [
-      "Filling in around a far hex says all is good",
-      "A full hand reminds you to place or sell",
-      "A sound setting against crackling music"
+      "The food icon is now wheat"
     ]
   },
   "android": {
-    "file": "frontier-0.66.78-android.pck",
-    "size": 4361928,
-    "sha256": "69fe9b7d87876036e5a769c4760745a535c94706bbc432d854d843968b572716"
+    "file": "frontier-0.66.80-android.pck",
+    "size": 4362904,
+    "sha256": "ded8916a836c854991e355ffdcde20c5b151593ce78f642d772eea50416fe0b2"
   },
   "windows": {
-    "file": "frontier-0.66.78-windows.pck",
-    "size": 4331320,
-    "sha256": "481fe00dd5f095b2b06aabf71505778224e3649b973d44f1cb9a48c9294108e9"
+    "file": "frontier-0.66.80-windows.pck",
+    "size": 4332296,
+    "sha256": "c06911792baf321273311f10fcf0c83c356cd7633f6e850c708a5fa3f3e8e753"
   }
 }
