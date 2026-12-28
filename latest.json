@@ -1,15 +1,27 @@
 {
-  "version": "0.66.68",
+  "version": "0.66.70",
   "engine": "4.6.3",
   "shell": 1,
+  "notes": {
+    "tr": [
+      "Güncelleme kaç MB indiğini ve neyin değiştiğini yazar",
+      "Ana menüde Sürüm notları",
+      "Öğretici baştan düzenlendi"
+    ],
+    "en": [
+      "The update shows its size and what changed",
+      "Release notes in the main menu",
+      "The tutorial was reworked"
+    ]
+  },
   "android": {
-    "file": "frontier-0.66.68-android.pck",
-    "size": 4244960,
-    "sha256": "4c090afff52bef9936334d74458f2bbaeef5e513d434b4af68c2ed832ffa7bd1"
+    "file": "frontier-0.66.70-android.pck",
+    "size": 4258668,
+    "sha256": "235d1d8ce4609904b83b620393272ac6944eab253570cb374fe04317bb35a961"
   },
   "windows": {
-    "file": "frontier-0.66.68-windows.pck",
-    "size": 4214336,
-    "sha256": "2422ca30a35a11730a1d6127398dee37aa7132b0e828ec421b4dac7eb12cb767"
+    "file": "frontier-0.66.70-windows.pck",
+    "size": 4228044,
+    "sha256": "5b754122de82162a4475a36a0700a8825e31cbf84b4cd751c46232e877654a6d"
   }
 }
