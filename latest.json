@@ -1,23 +1,27 @@
 {
-  "version": "0.66.80",
+  "version": "0.66.82",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Yemek simgesi artık buğday"
+      "Eğitim kısaldı: 20 adım yerine 13",
+      "Kart şansı ve asker sınırı artık açıklanıyor",
+      "Koyduğun hex sayısı ekranda"
     ],
     "en": [
-      "The food icon is now wheat"
+      "A shorter lesson: 13 steps instead of 20",
+      "Card chance and the soldier limit are explained",
+      "The number of hexes you laid is on screen"
     ]
   },
   "android": {
-    "file": "frontier-0.66.80-android.pck",
-    "size": 4362904,
-    "sha256": "ded8916a836c854991e355ffdcde20c5b151593ce78f642d772eea50416fe0b2"
+    "file": "frontier-0.66.82-android.pck",
+    "size": 4371220,
+    "sha256": "586b1e853d317573fb258e2310300bfb669c2cabf170904772dd449ad4a9f682"
   },
   "windows": {
-    "file": "frontier-0.66.80-windows.pck",
-    "size": 4332296,
-    "sha256": "c06911792baf321273311f10fcf0c83c356cd7633f6e850c708a5fa3f3e8e753"
+    "file": "frontier-0.66.82-windows.pck",
+    "size": 4340612,
+    "sha256": "9344f35b3597a083048b90ac7d4927536febbd9b24c6df4c4b09f6ed55cc0087"
   }
 }
