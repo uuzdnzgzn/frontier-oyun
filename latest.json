@@ -1,25 +1,23 @@
 {
-  "version": "0.66.88",
+  "version": "0.66.90",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Kesme taştan madenler, komşusuyla büyüyen tepeler",
-      "Çiftlik yolları artık yavaş yavaş oluşur"
+      "Tarla kanalları nehirden doğal ayrılır"
     ],
     "en": [
-      "Mines of cut stone, hills that grow with their neighbours",
-      "Farm roads now wear in slowly"
+      "Field brooks flow out of the river"
     ]
   },
   "android": {
-    "file": "frontier-0.66.88-android.pck",
-    "size": 4396840,
-    "sha256": "c71ff9505a82e0bb1fe84757ea08b6b1230db76da1d7bd98a7320b30a71c3e7a"
+    "file": "frontier-0.66.90-android.pck",
+    "size": 4409104,
+    "sha256": "30f98c7193e59932f7a61865cdbffb50c93ec1fe7cf59440c97b7dc09bbf18df"
   },
   "windows": {
-    "file": "frontier-0.66.88-windows.pck",
-    "size": 4366216,
-    "sha256": "51f1dadc92983c9cbe961a228b84ed83272b164f19bd5569a0430484143ce9b3"
+    "file": "frontier-0.66.90-windows.pck",
+    "size": 4378496,
+    "sha256": "cd1fdd17310f25376c5bcc29017512f4fef0e96c11f522d143fc66d2fda4f3f6"
   }
 }
