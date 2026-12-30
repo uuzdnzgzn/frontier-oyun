@@ -1,23 +1,23 @@
 {
-  "version": "0.66.92",
+  "version": "0.66.93",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Tarla kanalları yolun altından geçer"
+      "Güncelleme ekranı inen MB'yi doğru yazar"
     ],
     "en": [
-      "Field brooks pass under the road"
+      "The update screen counts the real MB"
     ]
   },
   "android": {
-    "file": "frontier-0.66.92-android.pck",
-    "size": 4418736,
-    "sha256": "558ead186a267434a9c5a42feef7f867a21cf4a8ddbc1d0eb3cd0b2d28ed22d6"
+    "file": "frontier-0.66.94-android.pck",
+    "size": 4421580,
+    "sha256": "b59b00643d19d19076f85abe60b55a6ce6ec395aeaa9f82b0848a6ad922abd5e"
   },
   "windows": {
-    "file": "frontier-0.66.92-windows.pck",
-    "size": 4388128,
-    "sha256": "f416508593db94f0fa49222a1015c27c4f0ba0e8ddf2864efc5b98aaa8cca3d8"
+    "file": "frontier-0.66.94-windows.pck",
+    "size": 4390972,
+    "sha256": "bb5f121f13d00dec30e026b80592bf87042bafa567f2580bd2b041a431649e92"
   }
 }
