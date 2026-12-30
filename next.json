@@ -1,23 +1,23 @@
 {
-  "version": "0.66.94",
+  "version": "0.66.96",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Güncelleme ekranı inen MB'yi doğru yazar"
+      "Köprüler artık kemerli ahşap köprü"
     ],
     "en": [
-      "The update screen counts the real MB"
+      "Bridges are now arched wooden bridges"
     ]
   },
   "android": {
-    "file": "frontier-0.66.94-android.pck",
-    "size": 4421580,
-    "sha256": "b59b00643d19d19076f85abe60b55a6ce6ec395aeaa9f82b0848a6ad922abd5e"
+    "file": "frontier-0.66.96-android.pck",
+    "size": 4431692,
+    "sha256": "e462f43a613695fa2d232aeae0d7e780ecc4dec45b69af6dc8bef0eef04d89b0"
   },
   "windows": {
-    "file": "frontier-0.66.94-windows.pck",
-    "size": 4390972,
-    "sha256": "bb5f121f13d00dec30e026b80592bf87042bafa567f2580bd2b041a431649e92"
+    "file": "frontier-0.66.96-windows.pck",
+    "size": 4401068,
+    "sha256": "a48f63bd890c2c68aa0de7b9c8536057dfe7bc7dfc25e327d4719ead1c58cbf8"
   }
 }
