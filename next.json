@@ -1,23 +1,23 @@
 {
-  "version": "0.66.96",
+  "version": "0.66.98",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Köprüler artık kemerli ahşap köprü"
+      "Köprüler küçüldü, arabalara uydu"
     ],
     "en": [
-      "Bridges are now arched wooden bridges"
+      "Bridges are smaller and fit the carts"
     ]
   },
   "android": {
-    "file": "frontier-0.66.96-android.pck",
-    "size": 4431692,
-    "sha256": "e462f43a613695fa2d232aeae0d7e780ecc4dec45b69af6dc8bef0eef04d89b0"
+    "file": "frontier-0.66.98-android.pck",
+    "size": 4435580,
+    "sha256": "0674b2e9f7612488f7677a9dcc51d5c1f75937be961de256be079f189c289c72"
   },
   "windows": {
-    "file": "frontier-0.66.96-windows.pck",
-    "size": 4401068,
-    "sha256": "a48f63bd890c2c68aa0de7b9c8536057dfe7bc7dfc25e327d4719ead1c58cbf8"
+    "file": "frontier-0.66.98-windows.pck",
+    "size": 4404956,
+    "sha256": "e7424d8443317e4aa92e6a492539d586dd53758019af24f9e8fc2e6537fa5f7f"
   }
 }
