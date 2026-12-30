@@ -1,23 +1,25 @@
 {
-  "version": "0.66.86",
+  "version": "0.66.88",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Tepe, maden ve açık ocak baştan çizildi"
+      "Kesme taştan madenler, komşusuyla büyüyen tepeler",
+      "Çiftlik yolları artık yavaş yavaş oluşur"
     ],
     "en": [
-      "Hills, mines and open pits redrawn"
+      "Mines of cut stone, hills that grow with their neighbours",
+      "Farm roads now wear in slowly"
     ]
   },
   "android": {
-    "file": "frontier-0.66.86-android.pck",
-    "size": 4373620,
-    "sha256": "7d39b4f67fa82431f05fe7ad7716c7c80306259f66b682e381c788027f880895"
+    "file": "frontier-0.66.88-android.pck",
+    "size": 4396840,
+    "sha256": "c71ff9505a82e0bb1fe84757ea08b6b1230db76da1d7bd98a7320b30a71c3e7a"
   },
   "windows": {
-    "file": "frontier-0.66.86-windows.pck",
-    "size": 4343012,
-    "sha256": "4f82e7afa6ad50ffd5feb476d56e58e389d9e52d7f2ccd1be70528f2661735de"
+    "file": "frontier-0.66.88-windows.pck",
+    "size": 4366216,
+    "sha256": "51f1dadc92983c9cbe961a228b84ed83272b164f19bd5569a0430484143ce9b3"
   }
 }
