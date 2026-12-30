@@ -1,23 +1,23 @@
 {
-  "version": "0.66.90",
+  "version": "0.66.92",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Tarla kanalları nehirden doğal ayrılır"
+      "Tarla kanalları yolun altından geçer"
     ],
     "en": [
-      "Field brooks flow out of the river"
+      "Field brooks pass under the road"
     ]
   },
   "android": {
-    "file": "frontier-0.66.90-android.pck",
-    "size": 4409104,
-    "sha256": "30f98c7193e59932f7a61865cdbffb50c93ec1fe7cf59440c97b7dc09bbf18df"
+    "file": "frontier-0.66.92-android.pck",
+    "size": 4418736,
+    "sha256": "558ead186a267434a9c5a42feef7f867a21cf4a8ddbc1d0eb3cd0b2d28ed22d6"
   },
   "windows": {
-    "file": "frontier-0.66.90-windows.pck",
-    "size": 4378496,
-    "sha256": "cd1fdd17310f25376c5bcc29017512f4fef0e96c11f522d143fc66d2fda4f3f6"
+    "file": "frontier-0.66.92-windows.pck",
+    "size": 4388128,
+    "sha256": "f416508593db94f0fa49222a1015c27c4f0ba0e8ddf2864efc5b98aaa8cca3d8"
   }
 }
