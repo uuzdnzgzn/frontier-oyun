@@ -1,23 +1,23 @@
 {
-  "version": "0.67.10",
+  "version": "0.67.12",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Yeni açılış ekranı ve ana menü"
+      "Askerler dövüşte yanlara yayılıyor"
     ],
     "en": [
-      "New opening screen and main menu"
+      "Soldiers spread out to fight"
     ]
   },
   "android": {
-    "file": "frontier-0.67.10-android.pck",
-    "size": 4664252,
-    "sha256": "c409582ce5d3b821061972835ca06afc28bae412d6a5ea048ddac4d4898214fe"
+    "file": "frontier-0.67.12-android.pck",
+    "size": 4669344,
+    "sha256": "aef6f3e8198c60be90a12a12c9965e567f0dd5868c3721dc3acdc3cbf76a2095"
   },
   "windows": {
-    "file": "frontier-0.67.10-windows.pck",
-    "size": 4633644,
-    "sha256": "9f973feb41688795dd128a1564c3b0e55e9b8c33e82a4bc6c446ba59929abdf4"
+    "file": "frontier-0.67.12-windows.pck",
+    "size": 4638720,
+    "sha256": "bb7ef2d37c3a32f18fd9fc6f7e8851a4ee20da40d4119be317167167f9989499"
   }
 }
