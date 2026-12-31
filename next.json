@@ -1,23 +1,23 @@
 {
-  "version": "0.67.20",
+  "version": "0.67.22",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Sur çek, karakol kur, düşman toprağını al"
+      "Karakol artık düşman hexine kuruluyor, hex senin oluyor"
     ],
     "en": [
-      "Build walls and outposts, take enemy land"
+      "Outposts go on enemy hexes and make them yours"
     ]
   },
   "android": {
-    "file": "frontier-0.67.20-android.pck",
-    "size": 4716640,
-    "sha256": "925ce45d55d48adac1f87acd1f76cde91b597c2571aba782b0288cb5b0c5a061"
+    "file": "frontier-0.67.22-android.pck",
+    "size": 4721280,
+    "sha256": "edfcd9bcae2da607c3fd3a777926b5a25d9ff77443eb42c76dd386aee336f780"
   },
   "windows": {
-    "file": "frontier-0.67.20-windows.pck",
-    "size": 4686032,
-    "sha256": "895c7408db5ebe18f99a95c129c5183a921d0e24e0f27edfd2503e98235e96af"
+    "file": "frontier-0.67.22-windows.pck",
+    "size": 4690672,
+    "sha256": "be851d66a994489f4128bd2d54ffa2b55349516f491a783fbb86e145c6cedbd0"
   }
 }
