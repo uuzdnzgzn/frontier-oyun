@@ -1,23 +1,23 @@
 {
-  "version": "0.67.22",
+  "version": "0.67.24",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Karakol artık düşman hexine kuruluyor, hex senin oluyor"
+      "Büyük Eser: 10 parçada yükselen dev kule"
     ],
     "en": [
-      "Outposts go on enemy hexes and make them yours"
+      "The Great Work: a giant tower raised in 10 parts"
     ]
   },
   "android": {
-    "file": "frontier-0.67.22-android.pck",
-    "size": 4721280,
-    "sha256": "edfcd9bcae2da607c3fd3a777926b5a25d9ff77443eb42c76dd386aee336f780"
+    "file": "frontier-0.67.24-android.pck",
+    "size": 4735832,
+    "sha256": "f24d2fe6abadefe2ea8bf978db7f565ae70376755272090ffd05194ba85c2430"
   },
   "windows": {
-    "file": "frontier-0.67.22-windows.pck",
-    "size": 4690672,
-    "sha256": "be851d66a994489f4128bd2d54ffa2b55349516f491a783fbb86e145c6cedbd0"
+    "file": "frontier-0.67.24-windows.pck",
+    "size": 4705224,
+    "sha256": "a3ebb2b49096711a948aef180b54f32695b463cf9a633ed3336da5490e5afda6"
   }
 }
