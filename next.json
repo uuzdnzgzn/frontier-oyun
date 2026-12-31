@@ -1,23 +1,23 @@
 {
-  "version": "0.67.6",
+  "version": "0.67.8",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Madenler yavaş yavaş kazılıyor"
+      "Ekran sadeleşti, yazılar üst üste binmiyor"
     ],
     "en": [
-      "Mines are dug little by little"
+      "Cleaner screen, messages no longer overlap"
     ]
   },
   "android": {
-    "file": "frontier-0.67.6-android.pck",
-    "size": 4441116,
-    "sha256": "98dcdfc9a3f8aeb0870a59b1eba9d921c2842493a03098343e953da887f4ff28"
+    "file": "frontier-0.67.8-android.pck",
+    "size": 4446684,
+    "sha256": "e5c168c9bc93d69b6958aecc20e9d9edb04ffdbd777e49d341ce36a1376fbe7e"
   },
   "windows": {
-    "file": "frontier-0.67.6-windows.pck",
-    "size": 4410492,
-    "sha256": "75c0118f58abdff26b7bf806f6c3117422487d4e36e1fd82bce4c6faf9c39ef2"
+    "file": "frontier-0.67.8-windows.pck",
+    "size": 4416060,
+    "sha256": "290432ef2733bdeac005d24a58e579c533b05ae4197d2312557d2f76de32d041"
   }
 }
