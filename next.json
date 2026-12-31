@@ -1,23 +1,23 @@
 {
-  "version": "0.67.12",
+  "version": "0.67.14",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Askerler dövüşte yanlara yayılıyor"
+      "Binalar 3 seviyeye yükseliyor"
     ],
     "en": [
-      "Soldiers spread out to fight"
+      "Buildings rise to level 3"
     ]
   },
   "android": {
-    "file": "frontier-0.67.12-android.pck",
-    "size": 4669344,
-    "sha256": "aef6f3e8198c60be90a12a12c9965e567f0dd5868c3721dc3acdc3cbf76a2095"
+    "file": "frontier-0.67.14-android.pck",
+    "size": 4681360,
+    "sha256": "15e78d57e308a2d2adf10fad19f8da820942cf2258aef10b7bff732819f0ffa8"
   },
   "windows": {
-    "file": "frontier-0.67.12-windows.pck",
-    "size": 4638720,
-    "sha256": "bb7ef2d37c3a32f18fd9fc6f7e8851a4ee20da40d4119be317167167f9989499"
+    "file": "frontier-0.67.14-windows.pck",
+    "size": 4650736,
+    "sha256": "d0ff7b5837ea7ddafb8b3b0724bb052f48002dc818618fa036a7fdcc4ddd158b"
   }
 }
