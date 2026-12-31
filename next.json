@@ -1,23 +1,23 @@
 {
-  "version": "0.67.24",
+  "version": "0.67.26",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Büyük Eser: 10 parçada yükselen dev kule"
+      "Savaş işareti küçüldü, bina fiyatları tam yazıyor"
     ],
     "en": [
-      "The Great Work: a giant tower raised in 10 parts"
+      "Smaller battle marker, full building prices"
     ]
   },
   "android": {
-    "file": "frontier-0.67.24-android.pck",
-    "size": 4735832,
-    "sha256": "f24d2fe6abadefe2ea8bf978db7f565ae70376755272090ffd05194ba85c2430"
+    "file": "frontier-0.67.26-android.pck",
+    "size": 4736808,
+    "sha256": "9ac9af4db0cbb51f76f12ee9a11dab3eaef907bcb6873d971613afc76ca4dbec"
   },
   "windows": {
-    "file": "frontier-0.67.24-windows.pck",
-    "size": 4705224,
-    "sha256": "a3ebb2b49096711a948aef180b54f32695b463cf9a633ed3336da5490e5afda6"
+    "file": "frontier-0.67.26-windows.pck",
+    "size": 4706200,
+    "sha256": "22a237e3f2af8e088ca7f265d82ee6fb99c67a46e8b44ac6b430ff6bf63e22e7"
   }
 }
