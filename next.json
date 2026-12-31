@@ -1,23 +1,23 @@
 {
-  "version": "0.67.8",
+  "version": "0.67.10",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Ekran sadeleşti, yazılar üst üste binmiyor"
+      "Yeni açılış ekranı ve ana menü"
     ],
     "en": [
-      "Cleaner screen, messages no longer overlap"
+      "New opening screen and main menu"
     ]
   },
   "android": {
-    "file": "frontier-0.67.8-android.pck",
-    "size": 4446684,
-    "sha256": "e5c168c9bc93d69b6958aecc20e9d9edb04ffdbd777e49d341ce36a1376fbe7e"
+    "file": "frontier-0.67.10-android.pck",
+    "size": 4664252,
+    "sha256": "c409582ce5d3b821061972835ca06afc28bae412d6a5ea048ddac4d4898214fe"
   },
   "windows": {
-    "file": "frontier-0.67.8-windows.pck",
-    "size": 4416060,
-    "sha256": "290432ef2733bdeac005d24a58e579c533b05ae4197d2312557d2f76de32d041"
+    "file": "frontier-0.67.10-windows.pck",
+    "size": 4633644,
+    "sha256": "9f973feb41688795dd128a1564c3b0e55e9b8c33e82a4bc6c446ba59929abdf4"
   }
 }
