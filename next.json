@@ -1,23 +1,23 @@
 {
-  "version": "0.67.18",
+  "version": "0.67.20",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Zırhlı askerli maçın kaydı artık açılıyor"
+      "Sur çek, karakol kur, düşman toprağını al"
     ],
     "en": [
-      "Saves with armoured soldiers load again"
+      "Build walls and outposts, take enemy land"
     ]
   },
   "android": {
-    "file": "frontier-0.67.18-android.pck",
-    "size": 4690740,
-    "sha256": "3622d42c310b7ee941b0da8fd43491b6c65fde6f53cce38c705fb8ec888c5510"
+    "file": "frontier-0.67.20-android.pck",
+    "size": 4716640,
+    "sha256": "925ce45d55d48adac1f87acd1f76cde91b597c2571aba782b0288cb5b0c5a061"
   },
   "windows": {
-    "file": "frontier-0.67.18-windows.pck",
-    "size": 4660132,
-    "sha256": "668de3f19199243a17e160ca7a598ce58ff297773c3aa973d9f7f19565469243"
+    "file": "frontier-0.67.20-windows.pck",
+    "size": 4686032,
+    "sha256": "895c7408db5ebe18f99a95c129c5183a921d0e24e0f27edfd2503e98235e96af"
   }
 }
