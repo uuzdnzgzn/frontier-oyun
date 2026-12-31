@@ -1,23 +1,23 @@
 {
-  "version": "0.67.14",
+  "version": "0.67.16",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Binalar 3 seviyeye yükseliyor"
+      "Kışladan asker geliştirme: zırh, keskin ok, erzak"
     ],
     "en": [
-      "Buildings rise to level 3"
+      "Soldier upgrades at the barracks: armour, sharp arrows, rations"
     ]
   },
   "android": {
-    "file": "frontier-0.67.14-android.pck",
-    "size": 4681360,
-    "sha256": "15e78d57e308a2d2adf10fad19f8da820942cf2258aef10b7bff732819f0ffa8"
+    "file": "frontier-0.67.16-android.pck",
+    "size": 4690228,
+    "sha256": "1d0e98b4c77ef29c064b2d30245dd35e70fe8b4b9ad7129bcb2c8455736f9f3c"
   },
   "windows": {
-    "file": "frontier-0.67.14-windows.pck",
-    "size": 4650736,
-    "sha256": "d0ff7b5837ea7ddafb8b3b0724bb052f48002dc818618fa036a7fdcc4ddd158b"
+    "file": "frontier-0.67.16-windows.pck",
+    "size": 4659620,
+    "sha256": "c50fd165dc60ff1fca2874f9e16c5b3e195b1219e6c53a6dcd7b3f309fdc4d06"
   }
 }
