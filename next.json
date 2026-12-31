@@ -1,23 +1,23 @@
 {
-  "version": "0.67.2",
+  "version": "0.67.4",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Yollar köprüye pürüzsüz bağlanıyor"
+      "Arabalar büyüdü, köprüye uydu"
     ],
     "en": [
-      "Roads join bridges smoothly"
+      "Carts are bigger and fit the bridge"
     ]
   },
   "android": {
-    "file": "frontier-0.67.2-android.pck",
-    "size": 4437116,
-    "sha256": "c4b8df8b7b48a5f981990edda697f731f379f2d2053fa5bee6c0bec43fe5ed58"
+    "file": "frontier-0.67.4-android.pck",
+    "size": 4437548,
+    "sha256": "34ef1814df00cbf46a97d4b24e60589640dbe09079f9588b99f03abf10b80708"
   },
   "windows": {
-    "file": "frontier-0.67.2-windows.pck",
-    "size": 4406492,
-    "sha256": "4119e453a56a22431012325c682fde1301b4b2470e673abde8a55f3e7d77455c"
+    "file": "frontier-0.67.4-windows.pck",
+    "size": 4406924,
+    "sha256": "f5bc3e8edcb8d8ad6d378a200f4618e6f8a827c12f82a91c9bad5e768fb0b899"
   }
 }
