@@ -1,23 +1,23 @@
 {
-  "version": "0.67.4",
+  "version": "0.67.6",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Arabalar büyüdü, köprüye uydu"
+      "Madenler yavaş yavaş kazılıyor"
     ],
     "en": [
-      "Carts are bigger and fit the bridge"
+      "Mines are dug little by little"
     ]
   },
   "android": {
-    "file": "frontier-0.67.4-android.pck",
-    "size": 4437548,
-    "sha256": "34ef1814df00cbf46a97d4b24e60589640dbe09079f9588b99f03abf10b80708"
+    "file": "frontier-0.67.6-android.pck",
+    "size": 4441116,
+    "sha256": "98dcdfc9a3f8aeb0870a59b1eba9d921c2842493a03098343e953da887f4ff28"
   },
   "windows": {
-    "file": "frontier-0.67.4-windows.pck",
-    "size": 4406924,
-    "sha256": "f5bc3e8edcb8d8ad6d378a200f4618e6f8a827c12f82a91c9bad5e768fb0b899"
+    "file": "frontier-0.67.6-windows.pck",
+    "size": 4410492,
+    "sha256": "75c0118f58abdff26b7bf806f6c3117422487d4e36e1fd82bce4c6faf9c39ef2"
   }
 }
