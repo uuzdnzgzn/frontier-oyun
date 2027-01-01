@@ -1,23 +1,23 @@
 {
-  "version": "0.67.26",
+  "version": "0.67.28",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Savaş işareti küçüldü, bina fiyatları tam yazıyor"
+      "Askerlerini artık sen yönetiyorsun"
     ],
     "en": [
-      "Smaller battle marker, full building prices"
+      "You lead your soldiers now"
     ]
   },
   "android": {
-    "file": "frontier-0.67.26-android.pck",
-    "size": 4736808,
-    "sha256": "9ac9af4db0cbb51f76f12ee9a11dab3eaef907bcb6873d971613afc76ca4dbec"
+    "file": "frontier-0.67.28-android.pck",
+    "size": 4756836,
+    "sha256": "99f899684a447dbaeb6948bf5efc798cb4b7fbadc3ee1a57cf39cad3d673aacf"
   },
   "windows": {
-    "file": "frontier-0.67.26-windows.pck",
-    "size": 4706200,
-    "sha256": "22a237e3f2af8e088ca7f265d82ee6fb99c67a46e8b44ac6b430ff6bf63e22e7"
+    "file": "frontier-0.67.28-windows.pck",
+    "size": 4726228,
+    "sha256": "38e8871b1ab9ea34b0f995dbbbe6293ea070adc03d7848c31a4949c81bc285e3"
   }
 }
