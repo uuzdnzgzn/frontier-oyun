@@ -1,23 +1,23 @@
 {
-  "version": "0.67.30",
+  "version": "0.67.32",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Yepyeni tepeler, madenler ve nehirler"
+      "Oyun çok daha akıcı"
     ],
     "en": [
-      "All-new hills, mines and rivers"
+      "The game runs far smoother"
     ]
   },
   "android": {
-    "file": "frontier-0.67.30-android.pck",
-    "size": 4837160,
-    "sha256": "16cbd2b73cbad7e6a254453563b1458098273fa8a794c6316e7253c18d6440f6"
+    "file": "frontier-0.67.32-android.pck",
+    "size": 4860468,
+    "sha256": "8030d811a29cb5dafa753cb7df7351f4e53fb6bacf65d95d4951b1c492801748"
   },
   "windows": {
-    "file": "frontier-0.67.30-windows.pck",
-    "size": 4806552,
-    "sha256": "2b109fc95e3312e5f0f52c5b14c66bd484609a790733aa4fe9c987c6b8880ae0"
+    "file": "frontier-0.67.32-windows.pck",
+    "size": 4829860,
+    "sha256": "37e3ab083b1f5dcaaa516d0c7246ecd357287a33e9f25ea9d7e3a1b668050a07"
   }
 }
