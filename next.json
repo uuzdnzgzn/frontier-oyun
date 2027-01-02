@@ -1,23 +1,23 @@
 {
-  "version": "0.67.28",
+  "version": "0.67.30",
   "engine": "4.6.3",
   "shell": 1,
   "notes": {
     "tr": [
-      "Askerlerini artık sen yönetiyorsun"
+      "Yepyeni tepeler, madenler ve nehirler"
     ],
     "en": [
-      "You lead your soldiers now"
+      "All-new hills, mines and rivers"
     ]
   },
   "android": {
-    "file": "frontier-0.67.28-android.pck",
-    "size": 4756836,
-    "sha256": "99f899684a447dbaeb6948bf5efc798cb4b7fbadc3ee1a57cf39cad3d673aacf"
+    "file": "frontier-0.67.30-android.pck",
+    "size": 4837160,
+    "sha256": "16cbd2b73cbad7e6a254453563b1458098273fa8a794c6316e7253c18d6440f6"
   },
   "windows": {
-    "file": "frontier-0.67.28-windows.pck",
-    "size": 4726228,
-    "sha256": "38e8871b1ab9ea34b0f995dbbbe6293ea070adc03d7848c31a4949c81bc285e3"
+    "file": "frontier-0.67.30-windows.pck",
+    "size": 4806552,
+    "sha256": "2b109fc95e3312e5f0f52c5b14c66bd484609a790733aa4fe9c987c6b8880ae0"
   }
 }
